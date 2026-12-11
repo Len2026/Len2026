@@ -15,6 +15,7 @@
 
 > 2026 届软件工程本科，已毕业，正在找大模型应用开发的工作。<br>
 > Base 广东，平时写 Python，做 LangGraph / RAG / Agent 这一块。
+<img align="right" width="240" src="./assets/len.svg" alt="len" />
 
 - 🔭 现在在做：**Knowledge Agent** —— 把knowledge_base改造成单 Agent + 多工具的版本
 - 🌱 正在学：LlamaIndex、AgentScope（对照复刻自己做过的项目来学）
