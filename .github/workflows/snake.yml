@@ -1,5 +1,10 @@
 name: Generate Snake
 
+# 关键修复：默认的 GITHUB_TOKEN 只有读权限，推不到 output 分支
+# 加上这一段才允许它写仓库
+permissions:
+  contents: write
+
 on:
   schedule:
     - cron: "0 */6 * * *"
